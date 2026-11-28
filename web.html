@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records Manager</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Records Manager</h1>
+        <p>Manage Student Information Easily</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+                <input type="number" id="studentId"
+                    placeholder="Student ID" required>
+
+                <input type="text" id="studentName"
+                    placeholder="Student Name" required>
+
+                <input type="text" id="studentCourse"
+                    placeholder="Course Name" required>
+
+                <input type="number" id="studentMarks"
+                    placeholder="Marks (0-100)" required>
+
+                <button type="submit">Add Student</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="search-section">
+            <h2>Find Student</h2>
+            <input type="number" id="searchId"
+                placeholder="Enter Student ID">
+            <button onclick="searchStudent()">Search</button>
+            <div id="searchResult"></div>
+        </section>
+
+        <section>
+            <h2>All Student Records</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Course</th>
+                            <th>Marks</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Passed Students (50 or Above)</h2>
+            <ul id="passedStudents"></ul>
+        </section>
+
+        <section>
+            <h2>Student Names (Using map)</h2>
+            <p id="studentNames"></p>
+        </section>
+
+        <section class="counter">
+            <h2>Records Added</h2>
+            <h1 id="recordCount">0</h1>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student Records Manager | JavaScript Assignment</p>
+    </footer>
+
+    <script src="script4.js"></script>
+</body>
+</html>
